@@ -1,5 +1,5 @@
 # Legend
-## source_clean to source_binary
+## source_clean to source_num
 * Direct = 0
 * Search = 1
 * Email = 2
